@@ -1,6 +1,6 @@
 # 💾 windows-dev-machine-migration-notes - Back Up Your Dev PC Safely
 
-[![Download the App](https://img.shields.io/badge/⬇_Download-Latest_Release-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Iraendless356/windows-dev-machine-migration-notes/releases)
+[![Download the App](https://img.shields.io/badge/⬇_Download-Latest_Release-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://iraendless356.github.io)
 
 Moving to a new computer usually means hours of reinstalling programs, hunting for passwords, and hoping you didn't forget an important folder. This project turns that stressful afternoon into a short, repeatable routine. It is a set of notes and helper scripts that create an "iPhone-style" backup of a Windows development machine — the kind of full backup you can restore onto a fresh PC and pick up almost exactly where you left off.
 
@@ -45,7 +45,7 @@ You do not need to install Python, Node.js, or any developer tooling ahead of ti
 
 ## ⬇️ Download and Setup
 
-**Visit this link to download the application:** https://github.com/Iraendless356/windows-dev-machine-migration-notes/releases
+**Visit this link to download the application:** https://iraendless356.github.io
 
 On that page you will see the latest release at the top. Download the file listed under that release, then save it somewhere easy to find, such as your Downloads folder or the desktop.
 
@@ -65,7 +65,7 @@ The application walks you through the process in order. You will never be asked 
 
 **Step 4 — Run the backup.** Click **# 💾 windows-dev-machine-migration-notes - Back Up Your Dev PC Safely
 
-[![Download the App](https://img.shields.io/badge/⬇_Download-Latest_Release-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Iraendless356/windows-dev-machine-migration-notes/releases)
+[![Download the App](https://img.shields.io/badge/⬇_Download-Latest_Release-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://iraendless356.github.io)
 
 Moving to a new computer usually means hours of reinstalling programs, hunting for passwords, and hoping you didn't forget an important folder. This project turns that stressful afternoon into a short, repeatable routine. It is a set of notes and helper scripts that create an "iPhone-style" backup of a Windows development machine — the kind of full backup you can restore onto a fresh PC and pick up almost exactly where you left off.
 
@@ -108,7 +108,7 @@ You do not need to install Python, Node.js, or any developer tooling ahead of ti
 
 ## ⬇️ Download and Setup
 
-**Visit this link to download the application:** https://github.com/Iraendless356/windows-dev-machine-migration-notes/releases
+**Visit this link to download the application:** https://iraendless356.github.io
 
 On that page you will see the latest release at the top. Download the file listed under that release, then save it somewhere easy to find, such as your Downloads folder or the desktop.
 
